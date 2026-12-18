@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0435-non-overlapping-intervals](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0455-assign-cookies) |
+| [0485-max-consecutive-ones](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0493-reverse-pairs) |
 | [0560-subarray-sum-equals-k](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0560-subarray-sum-equals-k) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
