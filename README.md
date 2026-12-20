@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0213-house-robber-ii) |
 | [0229-majority-element-ii](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0229-majority-element-ii) |
+| [0268-missing-number](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0268-missing-number) |
 | [0303-range-sum-query-immutable](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0303-range-sum-query-immutable) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0435-non-overlapping-intervals](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0435-non-overlapping-intervals) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0229-majority-element-ii) |
+| [0268-missing-number](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0268-missing-number) |
 | [0424-longest-repeating-character-replacement](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0560-subarray-sum-equals-k) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0653-two-sum-iv-input-is-a-bst) |
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0229-majority-element-ii) |
+| [0268-missing-number](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0268-missing-number) |
 | [0435-non-overlapping-intervals](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0455-assign-cookies) |
 | [0973-k-closest-points-to-origin](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0973-k-closest-points-to-origin) |
@@ -207,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0033-search-in-rotated-sorted-array) |
 | [0222-count-complete-tree-nodes](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0222-count-complete-tree-nodes) |
+| [0268-missing-number](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0268-missing-number) |
 | [0493-reverse-pairs](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0493-reverse-pairs) |
 | [0981-time-based-key-value-store](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0981-time-based-key-value-store) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/sayanadhikary03/leetcode-v1/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -313,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0509-fibonacci-number) |
 | [0973-k-closest-points-to-origin](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0973-k-closest-points-to-origin) |
 | [1903-largest-odd-number-in-string](https://github.com/sayanadhikary03/leetcode-v1/tree/master/1903-largest-odd-number-in-string) |
@@ -324,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0090-subsets-ii) |
 | [0222-count-complete-tree-nodes](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0222-count-complete-tree-nodes) |
 | [0231-power-of-two](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0268-missing-number) |
 ## Memoization
 |  |
 | ------- |
