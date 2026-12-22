@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0493-reverse-pairs) |
 | [0560-subarray-sum-equals-k](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0560-subarray-sum-equals-k) |
+| [0621-task-scheduler](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0621-task-scheduler) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0860-lemonade-change](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0860-lemonade-change) |
 | [0904-fruit-into-baskets](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0904-fruit-into-baskets) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0268-missing-number) |
 | [0424-longest-repeating-character-replacement](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0560-subarray-sum-equals-k) |
+| [0621-task-scheduler](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0621-task-scheduler) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0904-fruit-into-baskets](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0904-fruit-into-baskets) |
@@ -116,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0135-candy](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0135-candy) |
 | [0435-non-overlapping-intervals](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0455-assign-cookies) |
+| [0621-task-scheduler](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0621-task-scheduler) |
 | [0678-valid-parenthesis-string](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0678-valid-parenthesis-string) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0860-lemonade-change](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0860-lemonade-change) |
@@ -135,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0268-missing-number) |
 | [0435-non-overlapping-intervals](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0455-assign-cookies) |
+| [0621-task-scheduler](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0621-task-scheduler) |
 | [0973-k-closest-points-to-origin](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0977-squares-of-a-sorted-array) |
 | [1331-rank-transform-of-an-array](https://github.com/sayanadhikary03/leetcode-v1/tree/master/1331-rank-transform-of-an-array) |
@@ -199,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0023-merge-k-sorted-lists) |
+| [0621-task-scheduler](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0621-task-scheduler) |
 | [0973-k-closest-points-to-origin](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/sayanadhikary03/leetcode-v1/tree/master/1046-last-stone-weight) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/sayanadhikary03/leetcode-v1/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -284,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0229-majority-element-ii) |
+| [0621-task-scheduler](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0621-task-scheduler) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/sayanadhikary03/leetcode-v1/tree/master/3517-smallest-palindromic-rearrangement-i) |
 ## Quicksort
 |  |
