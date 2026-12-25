@@ -7,6 +7,7 @@ public:
         for(int num : nums){
             if(count == 0){
                 majority = num;
+                // count++;
             }
             if(num == majority) count++;
             else count--;
