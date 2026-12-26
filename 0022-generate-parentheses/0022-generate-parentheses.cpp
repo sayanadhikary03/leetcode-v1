@@ -53,7 +53,7 @@ public:
     vector<string> generateParenthesis(int n) {
         vector<string> ans;
         string temp;
-        temp.reserve(2 * n); // Optional: pre-allocates exact final size
+        // temp.reserve(2 * n); // Optional: pre-allocates exact final size
         solve(0, 0, n, temp, ans);
         return ans;
     }
