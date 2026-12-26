@@ -154,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0022-generate-parentheses](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0022-generate-parentheses) |
 | [0058-length-of-last-word](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0058-length-of-last-word) |
 | [0072-edit-distance](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0072-edit-distance) |
 | [0093-restore-ip-addresses](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0093-restore-ip-addresses) |
@@ -280,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0022-generate-parentheses) |
 | [0090-subsets-ii](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0090-subsets-ii) |
 | [0093-restore-ip-addresses](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0093-restore-ip-addresses) |
 ## Enumeration
@@ -301,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0022-generate-parentheses) |
 | [0045-jump-game-ii](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0062-unique-paths) |
@@ -348,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bracket Sequences
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0022-generate-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/sayanadhikary03/leetcode-v1/tree/master/0678-valid-parenthesis-string) |
 ## Combinatorics
 |  |
