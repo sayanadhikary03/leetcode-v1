@@ -12,43 +12,25 @@
 class Solution {
 public:
     vector<vector<int>> zigzagLevelOrder(TreeNode* root) {
-        vector<vector<int>> result;
-
-        if (root == NULL) return result;
-
-        queue<TreeNode*> nodequeue;
-        nodequeue.push(root);
-
+        vector<vector<int>> ans;
+        if (root == nullptr) return ans;
+        queue<TreeNode*> q;
+        q.push(root);
         bool lefttoright = true;
-
-        while (!nodequeue.empty()) {
-            int n = nodequeue.size();
-
-            vector<int> list(n);
-
-            for (int i = 0; i < n; i++) {
-                TreeNode* node = nodequeue.front();
-                nodequeue.pop();
-
-                // Position where we put the node value
-                int index = lefttoright ? i : (n - 1 - i);
-
-                list[index] = node->val;
-
-                if (node->left != NULL)
-                    nodequeue.push(node->left);
-
-                if (node->right != NULL)
-                    nodequeue.push(node->right);
-            }  // <-- CLOSE THE FOR LOOP HERE
-
-            // Switch direction for the next level
+        while (!q.empty()) {
+            int lvlsize = q.size();
+            vector<int> temp(lvlsize);
+            for (int i = 0; i < lvlsize; i++) {
+                TreeNode* t = q.front();
+                q.pop();
+                int idx = lefttoright ? i : (lvlsize - 1 - i);
+                temp[idx] = t->val;
+                if (t->left) q.push(t->left);
+                if (t->right) q.push(t->right);
+            }
+            ans.push_back(temp);
             lefttoright = !lefttoright;
-
-            // Add current level
-            result.push_back(list);
         }
-
-        return result;
+        return ans;
     }
-};
+}; 
