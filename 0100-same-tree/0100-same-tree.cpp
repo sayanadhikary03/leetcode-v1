@@ -12,17 +12,17 @@
 class Solution {
 public:
     bool isSameTree(TreeNode* p, TreeNode* q) {
-        // Both are NULL → same
-        if(p == NULL && q == NULL) return true;
-
-        // One is NULL → different
-        if(p == NULL || q == NULL) return false;
-
-        // Values are different → different
-        if(p->val != q->val) return false;
-
-        // Check left and right subtrees
-        return isSameTree(p->left, q->left) &&
-               isSameTree(p->right, q->right);
+        // 1. Both nodes are null: identical at this branch
+        if (p == nullptr && q == nullptr) {
+            return true;
+        }
+        
+        // 2. Only one node is null, or their values don't match
+        if (p == nullptr || q == nullptr || p->val != q->val) {
+            return false;
+        }
+        
+        // 3. Recursively check both left and right subtrees
+        return isSameTree(p->left, q->left) && isSameTree(p->right, q->right);
     }
 };
